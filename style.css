@@ -997,3 +997,18 @@ button:focus-visible {
         height: 230px;
     }
 }
+/* TASKMINDAI PROJECT IMAGE SIZE */
+.taskmind-card .project-image {
+    height: 180px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.taskmind-card .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
